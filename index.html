@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Сравнение характеристик</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background:#edeff3; color:#020202; }
+    table { border-collapse: collapse; width:100%; max-width:1000px; margin: 0 auto 20px; background:#fff; }
+    caption { caption-side: top;  padding:12px; font-weight:700; }
+    thead th, tfoot td { background:#222; color:#fff; padding:10px; text-align:left; }
+    th, td { padding:10px; vertical-align:middle; }
+    tbody tr:nth-child(even) { background:#e3eef3; }
+    details { margin:10px 0; }
+    summary { font-weight:700; cursor:pointer; }
+    mark { background: #d3b7ea; padding:0 4px; border-radius:2px; }
+  </style>
+</head>
+<body>
+  <h1 align="center">‖ Сравнение характеристик автомобилей ‖</h1>
+
+  <table aria-describedby="table-desc">
+    <caption id="table-desc">Сравнение основных характеристик: Lamborghini, Voyah и Jaguar</caption>
+    <thead>
+      <tr>
+        <th>Характеристика</th>
+        <th>Lamborghini (Aventador)</th>
+        <th>Voyah (Free)</th>
+        <th>Jaguar (I-PACE)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">1. Самая дорогая модель</th>
+        <td><mark>Aventador — обычно самая дорогая</mark></td>
+        <td>Free — премиум-EV, <span>дороже обычных SUV</span></td>
+        <td>I-PACE — премиум, но обычно дешевле Aventador</td>
+      </tr>
+
+      <tr>
+        <th scope="row">2. Самая дешёвая модель</th>
+        <td>— (Lamborghini обычно самая дорогая)</td>
+        <td>— (Voyah — премиум EV)</td>
+        <td><mark>Jaguar I-PACE — из трёх часто самая доступная в цене</mark></td>
+      </tr>
+
+      <tr>
+        <th scope="row">3. Двигатель</th>
+        <td>Бензиновый V12 (атмосферный) — спортивный мотор</td>
+        <td><mark>Электрическая силовая установка (EV / PHEV в разных вариантах)</mark></td>
+        <td>Полностью электрический (движок(и) постоянного тока / синхронные)</td>
+      </tr>
+
+      <tr>
+        <th scope="row">4. Расход топлива</th>
+        <td>Высокий (у бензинового спорткара) — много топлива</td>
+        <td>Если EV — электроэнергия; если PHEV — экономнее при смешанном цикле</td>
+        <td><mark>Электроэнергия (нет традиционного расхода бензина)</mark></td>
+      </tr>
+
+      <tr>
+        <th scope="row">5. Скорость (разгон 0–100 км/ч)</th>
+        <td><mark>Очень быстрый (примерно 2.8–3.5 с у топ-версий)</mark></td>
+        <td>Быстрый для SUV (зависит от конфигурации, обычно ~4–6 с для мощных версий)</td>
+        <td>Хорошая динамика для электрокара (~4.5–5.5 с в спортивных версиях)</td>
+      </tr>
+
+      <tr>
+        <th scope="row">6. Наличие экологических сертификатов</th>
+        <td>Соответствует нормам, но высокий CO₂ из-за бензинового мотора</td>
+        <td>EV / PHEV: более благоприятно с точки зрения локальных выбросов</td>
+        <td><mark>EV: низкие локальные выбросы, сертификация EV-стандартов</mark></td>
+      </tr>
+
+      <tr>
+        <th scope="row">7. Гарантийный срок</th>
+        <td>Обычно заводская гарантия ~2–3 года (точно уточняйте у дилера)</td>
+        <td><mark>Часто производитель даёт расширенные гарантийные опции (примерно 3–5 лет)</mark></td>
+        <td>Стандартно 3 года / часто с опциями расширения; батарея — отдельно (см. дилера)</td>
+      </tr>
+
+      <tr>
+        <th scope="row">8. Максимальная скорость</th>
+        <td><mark>Очень высокая (250+ км/ч, у некоторых моделей 350+ км/ч)</mark></td>
+        <td>Высокая для SUV (ограничена электроникой, обычно >200 км/ч на топ-версиях)</td>
+        <td>Электрокар: обычно порядка 200+ км/ч у спортивных версий</td>
+      </tr>
+
+      <tr>
+        <th scope="row">9. Тип трансмиссии</th>
+        <td><mark>Скорее автомат/роботизированная (сопряжённая с ДВС, спорт-коробка)</mark></td>
+        <td>Электрическая трансмиссия (нет традиционной коробки передач)</td>
+        <td>Электрическая, одноступенчатая (нет классической коробки передач)</td>
+      </tr>
+
+      <tr>
+        <th scope="row">10. Количество передач</th>
+        <td><mark>Многоступенчатая роботизированная (примерно 7 передач у топ-моделей)</mark></td>
+        <td>EV: обычно 1 фиксированная передача (редуктор)</td>
+        <td>EV: 1-ступенчатая трансмиссия (редуктор), традиционных "передач" нет</td>
+      </tr>
+    </tbody>
+  </table>
+  <section>
+  <h2>Выводы</h2>
+  <p>
+    Судя по приведённым характеристикам, <mark>Lamborghini Aventador</mark> 
+    является самой производительной и престижной моделью из трёх. 
+    Она обладает <strong>самой высокой максимальной скоростью</strong>, 
+    <strong>мощным двигателем V12</strong> и 
+    <strong>спортивной динамикой разгона</strong>, что делает её лидером 
+    в сравнении.
+  </p>
+  <p>
+    Однако, у неё есть и недостатки: высокий расход топлива и отсутствие 
+    экологических преимуществ по сравнению с электромобилями Voyah и Jaguar. 
+    Тем не менее, по совокупности характеристик именно Aventador можно считать 
+    <mark>лучшей машиной среди представленных</mark>.
+  </p>
+  <img src="Машина.webp" width="430" height="270" title="✨Lamborghini Aventador✨" >
+</section>
+</body>
+</html>
